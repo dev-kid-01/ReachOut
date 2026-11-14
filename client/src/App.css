@@ -1,0 +1,35 @@
+/* ReachOut Global Application Styles */
+.f-standard {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.f-accessible {
+  font-family: 'Lexend', Arial, sans-serif;
+  letter-spacing: 0.02em;
+  word-spacing: 0.05em;
+  line-height: 1.7;
+}
+
+.f-dyslexic {
+  font-family: 'Comic Sans MS', 'OpenDyslexic', 'Trebuchet MS', sans-serif;
+  letter-spacing: 0.04em;
+  line-height: 1.8;
+}
+
+/* Skip link for screen readers */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #0c2e4b;
+  color: white;
+  padding: 8px 16px;
+  z-index: 9999;
+  transition: top 0.2s ease;
+  font-weight: 600;
+  border-radius: 0 0 4px 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
